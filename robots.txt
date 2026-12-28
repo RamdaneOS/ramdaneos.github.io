@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramdaneos.github.io/sitemap.xml
+Sitemap: https://ramdaneos.integraldd.com/sitemap.xml
